@@ -1,0 +1,3 @@
+Welcome to the Rapid-One wiki!
+
+Listen you hairy gay lesbain man lover blanket rubbish bin man i could beet you in fortnitee for $7000 because i have aimbot $5000 computer i bet u don't have anyone take care you or love you. I bet you fat gay mum collects rubbish and eats it! I will end you and throw you out of my window in a 1v4 i will find your ugly lesbain dad and clap him with a hand and my $700 renegaide raider aimbot account level 10000 i bet you are a chav roadman that only plays this gaynite game and doesnt go school. I bet you don't even see big girls with no clothes on lol lamo. I'll laugh wehn you are homeless on the street begging for v bucks for renegaide raider.
